@@ -1,35 +1,38 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+## Olá, eu sou o Lucas Carreiro 👋
 
-<p align="left"> 
-  Hello, my name is Lucas Carreiro. 
-  <br>
-  I'm 24 years old and I've acted as <strong>Data Analyst</strong>. 
-  <br>
-  I have a bachelor's degree in computer science.
-</p>
+**Analista de dados com foco em compras e vendas.** Uno a experiência de quem já esteve do lado da negociação (compras de commodities no varejo alimentar e área comercial na indústria) com ferramentas de dados para transformar planilhas e sistemas em decisões: dashboards, metas, margem e automações.
 
-<p align="left">
-  🤖 Languages: <strong>Python and Javascript(Vue.js e Node.js)</strong>
-</p>
+📍 Teresina, PI · Bacharel em Ciência da Computação
 
-<p align="left">
-  💼 Tools: <strong>VsCode</strong>
-</p>
+### O que eu faço
 
-<p align="left">
-  💌 I am available for new jobs, contact me: ⤵️
-</p>
+- **BI e dashboards**: indicadores de venda, meta, margem e positivação, com rankings por cliente, representante, unidade e categoria
+- **Compras e comercial**: acompanhamento de faturamento, negociação, cobertura de compradores e análise de margem por categoria
+- **Automação**: rotinas em Python e VBA que tiram o trabalho manual de relatórios e planilhas
 
-<p align="left">
-  <a href="mailto:contato.lucasscarreiro@gmail.com" alt="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-EMAIL" /></a>
+### Ferramentas
 
-  <a href="https://www.linkedin.com/in/lucas1carreiro1/" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" /></a>
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel%20%2B%20VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![SAP Business One](https://img.shields.io/badge/SAP%20Business%20One-em%20curso-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 
-  <a href="https://wa.me/5586994696581" alt="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&labelColor=25d366&logo=whatsapp&logoColor=white&link=API-DO-SEU-WHATSAPP"/></a>
+### Projetos em destaque
 
-  <a href="https://www.instagram.com/lucas_carreir0/" alt="Instagram">
-  <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white&link=LINK-DO-SEU-INSTAGRAM"/></a>
-</p>  
+| Projeto | O que é |
+|---|---|
+| [**BI Comercial**](https://github.com/LucasCarreiro/bi-comercial-demo) | Plataforma de inteligência comercial que uso no trabalho: rankings, grandes redes, metas, resultados por representante com mapa, PowerPoint e apresentação animada. Versão com dados fictícios. [Ver demonstração](https://lucascarreiro.github.io/bi-comercial-demo/) |
+| [**Painel comercial · Compras & Vendas**](https://github.com/LucasCarreiro/dashboard-comercial-varejo) | Venda, meta, tendência de fechamento e margem por unidade e categoria, com alertas automáticos. [Ver demonstração](https://lucascarreiro.github.io/dashboard-comercial-varejo/) |
+| [**Dashboard de prejuízo**](https://github.com/LucasCarreiro/dashboard-prejuizo) | Importa uma planilha e mostra as categorias, filiais e produtos que mais geram prejuízo |
+| [**Ponto RH**](https://github.com/LucasCarreiro/ponto-rh-app) | App de ponto eletrônico em React Native, com login, geolocalização e SQLite |
+| [**Automação web: busca de preços**](https://github.com/LucasCarreiro/automacao-web-busca-precos) | Selenium comparando preços de fornecedores e gerando relatório |
+
+### Contato
+
+[![E-mail](https://img.shields.io/badge/E--mail-contato.lucasscarreiro%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:contato.lucasscarreiro@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucas1carreiro1-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas1carreiro1/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-lucascarreiro.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://lucascarreiro.netlify.app/)
