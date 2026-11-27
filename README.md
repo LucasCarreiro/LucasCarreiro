@@ -1,6 +1,6 @@
-## Olá, eu sou o Lucas Carreiro 👋
+## Olá, eu sou o Lucas Carreiro 
 
-**Analista de dados com foco em compras e vendas.** Uno a experiência de quem já esteve do lado da negociação (compras de commodities no varejo alimentar e área comercial na indústria) com ferramentas de dados para transformar planilhas e sistemas em decisões: dashboards, metas, margem e automações.
+**Analista de dados com foco em compras e vendas.** Tenho a experiência de quem já esteve do lado da negociação (compras de commodities no varejo alimentar e área comercial na indústria) com ferramentas de dados para transformar planilhas e sistemas em decisões: dashboards, metas, margem e automações.
 
 📍 Teresina, PI · Bacharel em Ciência da Computação
 
